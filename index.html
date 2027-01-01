@@ -64,13 +64,13 @@ footer{text-align:center;font-size:11px;color:#4b5563;margin-top:32px;padding-to
     <button class="tab" onclick="show('general',this)">Clasificación general</button>
   </div>
   <div class="section active" id="sec-semanal">
-    <div class="week-pill">Semana 52</div>
+    <div class="week-pill">Semana 0</div>
     <div class="podium" id="podium-semanal"></div>
     <div class="section-label">Resto de participantes</div>
     <div class="card" id="resto-semanal"></div>
   </div>
   <div class="section" id="sec-general">
-    <div class="week-pill">Acumulado hasta semana 52</div>
+    <div class="week-pill">Acumulado hasta semana 0</div>
     <div class="top3" id="top3-general"></div>
     <div class="section-label">Clasificación completa</div>
     <div class="card">
@@ -83,11 +83,11 @@ footer{text-align:center;font-size:11px;color:#4b5563;margin-top:32px;padding-to
       <div id="gen-rows"></div>
     </div>
   </div>
-  <footer>Actualizado: 27 de diciembre de 2026 a las 23:53 · Corremón 2026</footer>
+  <footer>Actualizado: 01 de enero de 2027 a las 14:38 · Corremón 2026</footer>
 </div>
 <script>
-const DS=[{"posicion":1,"Nombre":"carlostrailrun","Kilometros":64.93,"pts_kms":20,"Desnivel":1882,"pts_desnivel":16,"Entrenes":"NO/NO","pts_entrenos":0,"Competicion":"NO","pts_carrera":0,"pts_totales_semana":36},{"posicion":2,"Nombre":"Roberto","Kilometros":48,"pts_kms":14,"Desnivel":2088,"pts_desnivel":20,"Entrenes":"NO/NO","pts_entrenos":0,"Competicion":"NO","pts_carrera":0,"pts_totales_semana":34},{"posicion":3,"Nombre":"JmgForner","Kilometros":48.15,"pts_kms":16,"Desnivel":1957,"pts_desnivel":18,"Entrenes":"NO/NO","pts_entrenos":0,"Competicion":"NO","pts_carrera":0,"pts_totales_semana":34},{"posicion":4,"Nombre":"Jorgetzu","Kilometros":58.13,"pts_kms":18,"Desnivel":654,"pts_desnivel":8,"Entrenes":"NO/NO","pts_entrenos":0,"Competicion":"NO","pts_carrera":0,"pts_totales_semana":26},{"posicion":5,"Nombre":"Jaime F. Palomares","Kilometros":26.13,"pts_kms":12,"Desnivel":1539,"pts_desnivel":14,"Entrenes":"NO/NO","pts_entrenos":0,"Competicion":"NO","pts_carrera":0,"pts_totales_semana":26},{"posicion":6,"Nombre":"Lisi","Kilometros":14.78,"pts_kms":10,"Desnivel":1043,"pts_desnivel":12,"Entrenes":"NO/NO","pts_entrenos":0,"Competicion":"NO","pts_carrera":0,"pts_totales_semana":22},{"posicion":7,"Nombre":"Pabloforo","Kilometros":8.5,"pts_kms":8,"Desnivel":920,"pts_desnivel":10,"Entrenes":"NO/NO","pts_entrenos":0,"Competicion":"NO","pts_carrera":0,"pts_totales_semana":18}];
-const DG=[{"posicion":1,"Nombre":"carlostrailrun","totalPuntos":1957,"semanasContadas":52},{"posicion":2,"Nombre":"Jorgetzu","totalPuntos":1582,"semanasContadas":47},{"posicion":3,"Nombre":"JmgForner","totalPuntos":1382,"semanasContadas":45},{"posicion":4,"Nombre":"Roberto","totalPuntos":1250,"semanasContadas":52},{"posicion":5,"Nombre":"Lisi","totalPuntos":1047,"semanasContadas":49},{"posicion":6,"Nombre":"LuisPas","totalPuntos":1044,"semanasContadas":46},{"posicion":7,"Nombre":"Roberto Herrera","totalPuntos":943,"semanasContadas":35},{"posicion":8,"Nombre":"Fermin Garat","totalPuntos":923,"semanasContadas":30},{"posicion":9,"Nombre":"ToniReMo","totalPuntos":607,"semanasContadas":43},{"posicion":10,"Nombre":"Jaime F. Palomares","totalPuntos":604,"semanasContadas":27},{"posicion":11,"Nombre":"PepeArcos","totalPuntos":595,"semanasContadas":43},{"posicion":12,"Nombre":"Yariholzer","totalPuntos":588,"semanasContadas":21},{"posicion":13,"Nombre":"Laura Mirasol","totalPuntos":434,"semanasContadas":41},{"posicion":14,"Nombre":"Ana MG","totalPuntos":314,"semanasContadas":38},{"posicion":15,"Nombre":"Pabloforo","totalPuntos":242,"semanasContadas":20},{"posicion":16,"Nombre":"KevinRevert","totalPuntos":211,"semanasContadas":17},{"posicion":17,"Nombre":"CarlosSanchezSanchez","totalPuntos":163,"semanasContadas":27},{"posicion":18,"Nombre":"MountainRafa","totalPuntos":161,"semanasContadas":26},{"posicion":19,"Nombre":"Nati Cabezas","totalPuntos":127,"semanasContadas":21},{"posicion":20,"Nombre":"HectorTomasLopez","totalPuntos":94,"semanasContadas":7},{"posicion":21,"Nombre":"C. Rabell","totalPuntos":84,"semanasContadas":10},{"posicion":22,"Nombre":"SusanaGCH","totalPuntos":70,"semanasContadas":7},{"posicion":23,"Nombre":"miguelrodriguezsanchez","totalPuntos":24,"semanasContadas":1},{"posicion":24,"Nombre":"Pauelife","totalPuntos":14,"semanasContadas":5},{"posicion":25,"Nombre":"Silvia Sánchez","totalPuntos":0,"semanasContadas":2}];
+const DS=[{"posicion":1,"Nombre":"PepeArcos","Kilometros":120,"pts_kms":20,"Desnivel":234,"pts_desnivel":20,"Entrenes":"NO/NO","pts_entrenos":0,"Competicion":"25","pts_carrera":15,"pts_totales_semana":55}];
+const DG=[{"posicion":1,"Nombre":"PepeArcos","totalPuntos":55,"semanasContadas":1}];
 const M=['🥇','🥈','🥉'];
 const RC=['rank1','rank2','rank3'];
 function show(id,btn){document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));document.getElementById('sec-'+id).classList.add('active');btn.classList.add('active');}
